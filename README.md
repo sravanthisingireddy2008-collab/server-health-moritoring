@@ -1,11 +1,11 @@
 # Server Health Monitoring and Alert System Using DevOps
 
-## 1. Introduction
+## 1\. Introduction
 
 This project monitors server health and identifies
 resource utilization problems using DevOps tools.
 
-## 2. Objectives
+## 2\. Objectives
 
 1. Monitor CPU usage.
 2. Monitor RAM usage.
@@ -16,18 +16,18 @@ resource utilization problems using DevOps tools.
 7. Automate deployment using Jenkins.
 8. Containerize applications using Docker.
 
-## 3. Technologies Used
+## 3\. Technologies Used
 
-- Python
-- Prometheus
-- Alertmanager
-- Node Exporter
-- Docker
-- Docker Compose
-- Jenkins
-- Git and GitHub
+* Python
+* Prometheus
+* Alertmanager
+* Node Exporter
+* Docker
+* Docker Compose
+* Jenkins
+* Git and GitHub
 
-## 4. Project Execution
+## 4\. Project Execution
 
 1. Install required software.
 2. Configure Prometheus.
@@ -38,7 +38,7 @@ resource utilization problems using DevOps tools.
 7. Access Prometheus dashboard.
 8. Configure Jenkins pipeline.
 
-## 5. Dashboard URLs
+## 5\. Dashboard URLs
 
 **Prometheus:** [http://localhost:9090](http://localhost:9090)
 
@@ -50,6 +50,9 @@ resource utilization problems using DevOps tools.
 
 **Windows Exporter:** [http://localhost:9182/metrics](http://localhost:9182/metrics)
 
-## 6. Conclusion
+**Jenkins Dashboard:** [http://localhost:8080](http://localhost:8080)
+
+## 6\. Conclusion
 
 This project provides automated server health monitoring using DevOps technologies. It collects server metrics, detects high resource utilization, and generates alerts to improve system reliability.
+
