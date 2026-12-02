@@ -40,15 +40,16 @@ resource utilization problems using DevOps tools.
 
 ## 5. Dashboard URLs
 
-Prometheus: http://localhost:9090
+**Prometheus:** [http://localhost:9090](http://localhost:9090)
 
-Alertmanager: http://localhost:9093
+**Alertmanager:** [http://localhost:9093](http://localhost:9093)
 
-Node Exporter: http://localhost:9100/metrics
+**Node Exporter:** [http://localhost:9100/metrics](http://localhost:9100/metrics)
+
+**Grafana Dashboard:** [http://localhost:3000](http://localhost:3000)
+
+**Windows Exporter:** [http://localhost:9182/metrics](http://localhost:9182/metrics)
 
 ## 6. Conclusion
 
-This project provides automated server health
-monitoring using DevOps technologies. It collects
-server metrics, detects high resource utilization
-and generates alerts to improve system reliability.
+This project provides automated server health monitoring using DevOps technologies. It collects server metrics, detects high resource utilization, and generates alerts to improve system reliability.
